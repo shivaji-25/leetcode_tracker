@@ -1,4 +1,4 @@
-// Last updated: 04/09/2026, 19:11:03
+// Last updated: 11/12/2026, 14:46:56
 1class Solution {
 2    public String reverseWords(String s) {
 3         String []arr=s.trim().split("\\s+");
